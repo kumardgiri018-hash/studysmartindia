@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="StudySmart India — free study tools, revision resources and practice for Indian students.">
+<title>StudySmart India | Learn Smarter</title>
+<style>
+:root{--navy:#14213d;--blue:#3157d5;--cyan:#eaf1ff;--ink:#172033;--muted:#65718a;--paper:#f6f8fc;--white:#fff;--line:#e4e9f2;--green:#16845b}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{max-width:1120px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-size:20px;font-weight:850;color:var(--navy);letter-spacing:-.5px}.brand span{color:var(--blue)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:#4b5870;text-decoration:none;font-size:14px;font-weight:650}nav a:hover{color:var(--blue)}
+main{max-width:1120px;margin:auto;padding:30px 22px 60px}
+.hero{background:linear-gradient(120deg,#14213d,#2949a9);color:white;border-radius:24px;padding:48px 42px;display:grid;grid-template-columns:1.4fr .8fr;gap:20px;align-items:center;overflow:hidden}
+.eyebrow{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#cbd8ff;font-weight:800}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-1.8px;margin:12px 0}
+.hero p{color:#e0e8ff;max-width:560px;margin:0 0 23px}
+.btn{border:0;border-radius:12px;padding:12px 17px;background:var(--blue);color:#fff;font-weight:750;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.light{background:#fff;color:var(--navy)}.hero-art{font-size:110px;text-align:center;filter:drop-shadow(0 15px 18px #09152c66)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:38px 0 16px}.section-head h2{margin:0;font-size:25px;letter-spacing:-.5px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 5px 18px #1c315008}
+.card .emoji{font-size:28px}.card h3{margin:9px 0 5px;font-size:17px}.card p{color:var(--muted);font-size:14px;margin:0 0 14px}
+.tool{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{font-size:13px;font-weight:700;display:block;margin:10px 0 5px}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid #d8dfeb;border-radius:10px;font:inherit;background:white;color:var(--ink)}
+.result{margin-top:12px;padding:12px;border-radius:10px;background:#eef4ff;color:#203d91;font-weight:750;min-height:44px}
+.muted{color:var(--muted);font-size:13px}
+.quiz-options{display:grid;gap:8px;margin-top:12px}.quiz-options button{background:#f5f7fc;color:var(--ink);border:1px solid var(--line);text-align:left;border-radius:10px;padding:11px;cursor:pointer}.quiz-options button:hover{border-color:var(--blue)}
+footer{background:#14213d;color:#dce5ff;padding:26px 22px;text-align:center;font-size:13px}footer strong{color:#fff}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:34px 25px}.hero-art{display:none}.grid{grid-template-columns:1fr 1fr}.tool-grid{grid-template-columns:1fr}nav{gap:11px}nav a{font-size:12px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}.hero{border-radius:18px}main{padding-left:15px;padding-right:15px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand">StudySmart<span>India</span></div>
+  <nav><a href="#tools">Study tools</a><a href="#practice">Practice</a><a href="#class10-boards">Class 10 Boards</a><a href="#resources">Resources</a></nav>
+</div></header>
+<main>
+  <section class="hero">
+    <div>
+      <div class="eyebrow">A smarter way to study</div>
+      <h1>Learn better.<br>Go further.</h1>
+      <p>Free, simple study tools and practice resources for students in India. Build strong basics, revise with confidence and make every study session count.</p>
+      <a class="btn light" href="#tools">Explore free tools</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">📚</div>
+  </section>
+
+  <div class="section-head" id="tools"><div><h2>Free study tools</h2><p>Quick helpers for everyday learning.</p></div></div>
+  <section class="grid">
+    <article class="card"><div class="emoji">🧮</div><h3>Percentage calculator</h3><p>Find a percentage or calculate marks quickly.</p><a class="btn" href="#calculator">Open calculator</a></article>
+    <article class="card"><div class="emoji">⏱️</div><h3>Study session timer</h3><p>Use focused study blocks with short breaks.</p><a class="btn" href="#timer">Open timer</a></article>
+    <article class="card"><div class="emoji">🗓️</div><h3>Study planner</h3><p>Write down today's subjects and tasks.</p><a class="btn" href="#planner">Make a plan</a></article>
+  </section>
+
+  <div class="section-head"><div><h2>Try a study tool</h2><p>These tools work directly in your browser.</p></div></div>
+  <section class="tool-grid">
+    <div class="tool" id="calculator">
+      <h3>🧮 Percentage calculator</h3>
+      <p class="muted">Enter the marks you obtained and the total marks.</p>
+      <label for="obtained">Marks obtained</label><input id="obtained" type="number" min="0" placeholder="e.g.  tu 425">
+      <label for="total">Total marks</label><input id="total" type="number" min="1" placeholder="e.g. 500">
+      <button class="btn" style="margin-top:13px" onclick="calculate()">Calculate percentage</button>
+      <div class="result" id="percentageResult" aria-live="polite">Your result will appear here.</div>
+    </div>
+    <div class="tool" id="timer">
+      <h3>⏱️ Focus timer</h3>
+      <p class="muted">A simple 25-minute focus session. Keep your phone aside while studying.</p>
+      <div id="clock" style="font-size:48px;font-weight:850;letter-spacing:2px;margin:12px 0">25:00</div>
+      <button class="btn" id="timerButton" onclick="toggleTimer()">Start</button>
+      <button class="btn" style="background:#e9edf5;color:#25324a" onclick="resetTimer()">Reset</button>
+      <p class="muted" id="timerStatus" aria-live="polite">Ready when you are.</p>
+    </div>
+  </section>
+
+  <div class="section-head" id="planner"><div><h2>Today's study planner</h2><p>Keep the plan realistic and protect your free time.</p></div></div>
+  <section class="tool">
+    <label for="task">Add a study task</label>
+    <div style="display:flex;gap:8px"><input id="task" placeholder="e.g. Revise acids, bases and salts"><button class="btn" onclick="addTask()">Add</button></div>
+    <ul id="taskList" style="padding-left:22px"></ul>
+    <p class="muted">Your tasks stay in this page while it remains open. This demo does not save them to an account.</p>
+  </section>
+
+  <div class="section-head" id="practice"><div><h2>Quick science quiz</h2><p>One question to test your understanding.</p></div></div>
+  <section class="tool">
+    <strong>Which gas is released when an acid reacts with most metals?</strong>
+    <div class="quiz-options">
+      <button onclick="answer(false)">A. Oxygen</button>
+      <button onclick="answer(true)">B. Hydrogen</button>
+      <button onclick="answer(false)">C. Nitrogen</button>
+      <button onclick="answer(false)">D. Carbon dioxide</button>
+    </div>
+    <div class="result" id="quizResult" aria-live="polite">Choose an answer to check it.</div>
+  </section>
+
+
+  <div class="section-head" id="class10-boards">
+    <div><h2>Class 10 Board Notes</h2><p>Chapter-wise notes for all five main subjects.</p></div>
+  </div>
+  <section class="tool" style="margin-bottom:16px">
+    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+      <div style="font-size:36px">🎓</div>
+      <div style="flex:1;min-width:190px">
+        <h3 style="margin:0">CBSE Class 10 Board Preparation</h3>
+        <p class="muted" style="margin:4px 0 0">Choose a subject, then select a chapter to open its notes. Notes will be added chapter by chapter.</p>
+      </div>
+      <span style="background:#eef4ff;color:#2547a8;padding:6px 10px;border-radius:20px;font-size:12px;font-weight:750">STUDYSMART NOTES</span>
+    </div>
+  </section>
+  <section class="grid" id="board-subjects">
+    <article class="card">
+      <div class="emoji">➗</div><h3>Mathematics</h3><p>Chapter-wise concepts, formulas, examples and revision points.</p>
+      <label for="mathChapters">Choose chapter</label>
+      <select id="mathChapters" onchange="showBoardNote('mathChapters','mathNote')">
+        <option value="">Select a chapter</option>
+        <option>Real Numbers</option><option>Polynomials</option><option>Pair of Linear Equations in Two Variables</option><option>Quadratic Equations</option><option>Arithmetic Progressions</option><option>Triangles</option><option>Coordinate Geometry</option><option>Introduction to Trigonometry</option><option>Some Applications of Trigonometry</option><option>Circles</option><option>Areas Related to Circles</option><option>Surface Areas and Volumes</option><option>Statistics</option><option>Probability</option>
+      </select><div class="result" id="mathNote">Select a chapter to view its notes.</div>
+    </article>
+    <article class="card">
+      <div class="emoji">🔬</div><h3>Science</h3><p>Physics, Chemistry and Biology notes, reactions and diagrams.</p>
+      <label for="scienceChapters">Choose chapter</label>
+      <select id="scienceChapters" onchange="showBoardNote('scienceChapters','scienceNote')">
+        <option value="">Select a chapter</option>
+        <option>Chemical Reactions and Equations</option><option>Acids, Bases and Salts</option><option>Metals and Non-metals</option><option>Carbon and Its Compounds</option><option>Life Processes</option><option>Control and Coordination</option><option>How do Organisms Reproduce?</option><option>Heredity</option><option>Light – Reflection and Refraction</option><option>The Human Eye and the Colourful World</option><option>Electricity</option><option>Magnetic Effects of Electric Current</option><option>Our Environment</option>
+      </select><div class="result" id="scienceNote">Select a chapter to view its notes.</div>
+    </article>
+    <article class="card">
+      <div class="emoji">🌍</div><h3>Social Science</h3><p>History, Geography, Political Science and Economics.</p>
+      <label for="sstChapters">Choose chapter</label>
+      <select id="sstChapters" onchange="showBoardNote('sstChapters','sstNote')">
+        <option value="">Select a chapter</option>
+        <optgroup label="History"><option>The Rise of Nationalism in Europe</option><option>Nationalism in India</option><option>The Making of a Global World</option><option>The Age of Industrialisation</option><option>Print Culture and the Modern World</option></optgroup>
+        <optgroup label="Geography"><option>Resources and Development</option><option>Forest and Wildlife Resources</option><option>Water Resources</option><option>Agriculture</option><option>Minerals and Energy Resources</option><option>Manufacturing Industries</option><option>Lifelines of National Economy</option></optgroup>
+        <optgroup label="Political Science"><option>Power Sharing</option><option>Federalism</option><option>Gender, Religion and Caste</option><option>Political Parties</option><option>Outcomes of Democracy</option></optgroup>
+        <optgroup label="Economics"><option>Development</option><option>Sectors of the Indian Economy</option><option>Money and Credit</option><option>Globalisation and the Indian Economy</option><option>Consumer Rights</option></optgroup>
+      </select><div class="result" id="sstNote">Select a chapter to view its notes.</div>
+    </article>
+    <article class="card">
+      <div class="emoji">📖</div><h3>English</h3><p>Literature, prose, poetry, grammar and writing skills.</p>
+      <label for="englishChapters">Choose book / chapter</label>
+      <select id="englishChapters" onchange="showBoardNote('englishChapters','englishNote')">
+        <option value="">Select a chapter</option>
+        <optgroup label="First Flight – Prose"><option>A Letter to God</option><option>Nelson Mandela: Long Walk to Freedom</option><option>Two Stories about Flying</option><option>From the Diary of Anne Frank</option><option>Glimpses of India</option><option>Mijbil the Otter</option><option>Madam Rides the Bus</option><option>The Sermon at Benares</option><option>The Proposal</option></optgroup>
+        <optgroup label="First Flight – Poems"><option>Dust of Snow</option><option>Fire and Ice</option><option>A Tiger in the Zoo</option><option>How to Tell Wild Animals</option><option>The Ball Poem</option><option>Amanda!</option><option>The Trees</option><option>Fog</option><option>The Tale of Custard the Dragon</option><option>For Anne Gregory</option></optgroup>
+        <optgroup label="Footprints Without Feet"><option>A Triumph of Surgery</option><option>The Thief's Story</option><option>The Midnight Visitor</option><option>A Question of Trust</option><option>Footprints Without Feet</option><option>The Making of a Scientist</option><option>The Necklace</option><option>Bholi</option><option>The Book That Saved the Earth</option></optgroup>
+        <option>Grammar and Writing Skills</option>
+      </select><div class="result" id="englishNote">Select a chapter to view its notes.</div>
+    </article>
+    <article class="card">
+      <div class="emoji">📝</div><h3>Hindi</h3><p>Chapter summaries, meanings, question answers and grammar.</p>
+      <label for="hindiChapters">Choose course / chapter</label>
+      <select id="hindiChapters" onchange="showBoardNote('hindiChapters','hindiNote')">
+        <option value="">Select a course or chapter</option>
+        <optgroup label="Hindi Course A – Kshitij"><option>Course A – Kshitij chapters</option><option>Course A – Kritika chapters</option><option>Course A – Grammar and Writing</option></optgroup>
+        <optgroup label="Hindi Course B – Sparsh"><option>Course B – Sparsh chapters</option><option>Course B – Sanchayan chapters</option><option>Course B – Grammar and Writing</option></optgroup>
+      </select><div class="result" id="hindiNote">Choose your Hindi course to view its chapter list.</div>
+    </article>
+  </section>
+  <p class="muted" style="margin-top:12px">Note: Chapter availability can vary by CBSE session and Hindi course. Check the current official syllabus. StudySmart India is an independent learning website.</p>
+
+  <div class="section-head" id="resources"><div><h2>Learning resources</h2><p>Useful starting points for independent study.</p></div></div>
+  <section class="grid">
+    <article class="card"><div class="emoji">📘</div><h3>NCERT textbooks</h3><p>Use official textbooks as your foundation for school learning.</p><a class="btn" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">Visit NCERT</a></article>
+    <article class="card"><div class="emoji">🎓</div><h3>DIKSHA</h3><p>Explore digital learning material and school resources.</p><a class="btn" href="https://diksha.gov.in/" target="_blank" rel="noopener">Visit DIKSHA</a></article>
+    <article class="card"><div class="emoji">📝</div><h3>CBSE</h3><p>Check official curriculum, sample papers and announcements.</p><a class="btn" href="https://www.cbse.gov.in/" target="_blank" rel="noopener">Visit CBSE</a></article>
+  </section>
+</main>
+<footer><strong>StudySmart India</strong> · Learn smarter, one step at a time.<br><span>Website by Devashish Giri.</span></footer>
+<script>
+function calculate(){
+ const a=Number(document.getElementById('obtained').value), b=Number(document.getElementById('total').value), out=document.getElementById('percentageResult');
+ if(document.getElementById('obtained').value===''||document.getElementById('total').value===''||b<=0||a<0||a>b){out.textContent='Enter valid marks (obtained marks cannot exceed total marks).';return;}
+ out.textContent='Percentage: '+(a/b*100).toFixed(2)+'%';
+}
+let seconds=1500, interval=null;
+function drawClock(){document.getElementById('clock').textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0');}
+function toggleTimer(){
+ const btn=document.getElementById('timerButton');
+ if(interval){clearInterval(interval);interval=null;btn.textContent='Resume';document.getElementById('timerStatus').textContent='Paused.';return;}
+ if(seconds===0)seconds=1500;
+ btn.textContent='Pause';document.getElementById('timerStatus').textContent='Focus session in progress.';
+ interval=setInterval(()=>{seconds--;drawClock();if(seconds<=0){clearInterval(interval);interval=null;btn.textContent='Start again';document.getElementById('timerStatus').textContent='Session complete. Take a short break!';}},1000);
+}
+function resetTimer(){if(interval)clearInterval(interval);interval=null;seconds=1500;drawClock();document.getElementById('timerButton').textContent='Start';document.getElementById('timerStatus').textContent='Ready when you are.';}
+function addTask(){const input=document.getElementById('task'), value=input.value.trim();if(!value)return;const li=document.createElement('li');li.textContent=value+' ';const done=document.createElement('button');done.textContent='Done';done.style.margin='5px';done.onclick=()=>{li.style.textDecoration='line-through';done.remove();};li.appendChild(done);document.getElementById('taskList').appendChild(li);input.value='';}
+
+function showBoardNote(selectId, resultId){
+ const selected=document.getElementById(selectId).value;
+ const output=document.getElementById(resultId);
+ if(!selected){output.textContent='Select a chapter to view its notes.';return;}
+ output.textContent='Notes for “'+selected+'” will appear here. This chapter is now part of the StudySmart India notes library; its full notes can be added next.';
+}
+
+function answer(correct){document.getElementById('quizResult').textContent=correct?'Correct! Most metals react with acids to release hydrogen gas.':'Not quite. The correct answer is hydrogen (B).';}
+</script>
+</body>
+</html>
